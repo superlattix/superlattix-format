@@ -1,0 +1,926 @@
+<?xml version="1.0"?>
+<model>
+  <metadata>
+    <format id="superlattix" version_major="2" version_minor="1" version_patch="9"/>
+    <schema href="https://superlattix.com/schema/v2.1.xsd"/>
+    <created at="2026-10-12T13:50:59Z" tool="superlattix-editor" tool_version="0.6.31"/>
+  </metadata>
+  <element variety="hexagon" uid="" specifier="0">
+    <pos x="99.98323" y="200" z="173.39969"/>
+    <start x="1" y="0" z="-0.00015737933"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="99.961105" w="0" h="0"/>
+  </element>
+  <element variety="hexagon" uid="" specifier="0">
+    <pos x="100.01814" y="200" z="346.62415"/>
+    <start x="0.9999997" y="0" z="-0.000796249"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="99.87932" w="0" h="0"/>
+  </element>
+  <element variety="hexagon" uid="" specifier="0">
+    <pos x="100.196945" y="200" z="519.7909"/>
+    <start x="-0.500627" y="0" z="0.8656631"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="100.12441" w="0" h="0"/>
+  </element>
+  <element variety="hexagon" uid="" specifier="0">
+    <pos x="250.07841" y="200" z="433.22723"/>
+    <start x="0.99999934" y="0" z="0.001060728"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="100.03471" w="0" h="0"/>
+  </element>
+  <element variety="hexagon" uid="" specifier="0">
+    <pos x="249.87122" y="200" z="259.93933"/>
+    <start x="-0.5003266" y="0" z="0.86583674"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="100.181694" w="0" h="0"/>
+  </element>
+  <element variety="hexagon" uid="" specifier="0">
+    <pos x="399.97247" y="200" z="173.25917"/>
+    <start x="-0.99999917" y="0" z="-0.0013333809"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="100.14367" w="0" h="0"/>
+  </element>
+  <element variety="hexagon" uid="" specifier="0">
+    <pos x="400.13568" y="200" z="346.7617"/>
+    <start x="0.5006776" y="0" z="0.8656338"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="100.1253" w="0" h="0"/>
+  </element>
+  <element variety="hexagon" uid="" specifier="0">
+    <pos x="250.10019" y="200" z="606.443"/>
+    <start x="1" y="0" z="0.00016975938"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="99.951904" w="0" h="0"/>
+  </element>
+  <element variety="hexagon" uid="" specifier="0">
+    <pos x="399.957" y="200" z="519.86957"/>
+    <start x="-0.49945834" y="0" z="-0.86633784"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="99.68799" w="0" h="0"/>
+  </element>
+  <element variety="hexagon" uid="" specifier="0">
+    <pos x="549.9196" y="200" z="433.25208"/>
+    <start x="0.9999992" y="0" z="-0.0012019391"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="100.012344" w="0" h="0"/>
+  </element>
+  <element variety="hexagon" uid="" specifier="0">
+    <pos x="550.0223" y="200" z="260.04422"/>
+    <start x="-0.49912912" y="0" z="0.86652756"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="99.97864" w="0" h="0"/>
+  </element>
+  <element variety="hexagon" uid="" specifier="0">
+    <pos x="699.97363" y="200" z="173.42197"/>
+    <start x="-0.9999998" y="0" z="-0.00050827756"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="100.02858" w="0" h="0"/>
+  </element>
+  <element variety="hexagon" uid="" specifier="0">
+    <pos x="850.12805" y="200" z="259.8072"/>
+    <start x="0.5007094" y="0" z="0.8656155"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="100.14124" w="0" h="0"/>
+  </element>
+  <element variety="hexagon" uid="" specifier="0">
+    <pos x="700.0564" y="200" z="346.67328"/>
+    <start x="-0.9999985" y="0" z="0.0016853338"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="99.9728" w="0" h="0"/>
+  </element>
+  <element variety="hexagon" uid="" specifier="0">
+    <pos x="549.798" y="200" z="606.2202"/>
+    <start x="-0.49954456" y="0" z="-0.86628824"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="99.9977" w="0" h="0"/>
+  </element>
+  <element variety="hexagon" uid="" specifier="0">
+    <pos x="700.1002" y="200" z="519.7457"/>
+    <start x="-0.5008121" y="0" z="-0.865556"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="100.11316" w="0" h="0"/>
+  </element>
+  <element variety="hexagon" uid="" specifier="0">
+    <pos x="850.1089" y="200" z="433.29657"/>
+    <start x="-0.50033325" y="0" z="-0.8658329"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="99.98134" w="0" h="0"/>
+  </element>
+  <element variety="hexagon" uid="" specifier="0">
+    <pos x="850.08435" y="200" z="606.37756"/>
+    <start x="-0.49913272" y="0" z="-0.8665255"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="99.96954" w="0" h="0"/>
+  </element>
+  <element variety="particle" uid="" specifier="0">
+    <pos x="800.3869" y="200" z="520.02826"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="0" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="particle" uid="" specifier="0">
+    <pos x="900.04126" y="200" z="520.05164"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="0" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="particle" uid="" specifier="0">
+    <pos x="950.20557" y="200" z="606.27313"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="0" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="particle" uid="" specifier="0">
+    <pos x="750.15314" y="200" z="606.3968"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="0" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="particle" uid="" specifier="0">
+    <pos x="900.1188" y="200" z="693.04614"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="0" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="particle" uid="" specifier="0">
+    <pos x="799.998" y="200" z="693.1298"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="0" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="particle" uid="" specifier="0">
+    <pos x="650.01385" y="200" z="606.6135"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="0" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="particle" uid="" specifier="0">
+    <pos x="599.90607" y="200" z="692.8449"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="0" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="particle" uid="" specifier="0">
+    <pos x="449.96036" y="200" z="606.3886"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="0" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="particle" uid="" specifier="0">
+    <pos x="350.07635" y="200" z="606.34503"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="0" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="particle" uid="" specifier="0">
+    <pos x="300.07593" y="200" z="693.0132"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="0" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="particle" uid="" specifier="0">
+    <pos x="499.9306" y="200" z="692.8526"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="0" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="particle" uid="" specifier="0">
+    <pos x="200.07356" y="200" z="692.9745"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="0" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="particle" uid="" specifier="0">
+    <pos x="150.06345" y="200" z="606.6474"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="0" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="particle" uid="" specifier="0">
+    <pos x="49.955574" y="200" z="606.516"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="0" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="particle" uid="" specifier="0">
+    <pos x="50.182976" y="200" z="433.19608"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="0" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="particle" uid="" specifier="0">
+    <pos x="150.1517" y="200" z="433.2699"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="0" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="particle" uid="" specifier="0">
+    <pos x="0.03239441" y="200" z="519.8801"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="0" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="particle" uid="" specifier="0">
+    <pos x="200.14932" y="200" z="519.9956"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="0" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="particle" uid="" specifier="0">
+    <pos x="0.23519135" y="200" z="346.75406"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="0" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="particle" uid="" specifier="0">
+    <pos x="50.09131" y="200" z="260.33533"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="0" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="particle" uid="" specifier="0">
+    <pos x="149.92966" y="200" z="260.08524"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="0" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="particle" uid="" specifier="0">
+    <pos x="199.99815" y="200" z="346.62253"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="0" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="particle" uid="" specifier="0">
+    <pos x="-0.034225464" y="200" z="173.55902"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="0" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="particle" uid="" specifier="0">
+    <pos x="199.9654" y="200" z="173.33698"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="0" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="particle" uid="" specifier="0">
+    <pos x="299.8685" y="200" z="173.27924"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="0" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="particle" uid="" specifier="0">
+    <pos x="350.11218" y="200" z="260.03052"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="0" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="particle" uid="" specifier="0">
+    <pos x="450.35022" y="200" z="260.16574"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="0" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="particle" uid="" specifier="0">
+    <pos x="500.16757" y="200" z="173.64752"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="0" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="particle" uid="" specifier="0">
+    <pos x="600.16016" y="200" z="173.664"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="0" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="particle" uid="" specifier="0">
+    <pos x="650.08984" y="200" z="260.06998"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="0" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="particle" uid="" specifier="0">
+    <pos x="800.195" y="200" z="173.46588"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="0" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="particle" uid="" specifier="0">
+    <pos x="900.0739" y="200" z="173.35999"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="0" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="particle" uid="" specifier="0">
+    <pos x="950.3767" y="200" z="259.82123"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="0" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="particle" uid="" specifier="0">
+    <pos x="750.01416" y="200" z="260.2739"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="0" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="particle" uid="" specifier="0">
+    <pos x="749.70795" y="200" z="86.762985"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="0" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="particle" uid="" specifier="0">
+    <pos x="650.04956" y="200" z="86.851425"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="0" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="particle" uid="" specifier="0">
+    <pos x="350.0778" y="200" z="86.459656"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="0" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="particle" uid="" specifier="0">
+    <pos x="449.84094" y="200" z="86.47687"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="0" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="particle" uid="" specifier="0">
+    <pos x="149.88298" y="200" z="87.05304"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="0" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="particle" uid="" specifier="0">
+    <pos x="50.100235" y="200" z="86.86296"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="0" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="particle" uid="" specifier="0">
+    <pos x="300.09015" y="200" z="346.78897"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="0" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="particle" uid="" specifier="0">
+    <pos x="350.1219" y="200" z="433.66043"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="0" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="particle" uid="" specifier="0">
+    <pos x="300.14563" y="200" z="520.11334"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="0" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="particle" uid="" specifier="0">
+    <pos x="500.09552" y="200" z="519.78125"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="0" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="particle" uid="" specifier="0">
+    <pos x="600.1641" y="200" z="519.7943"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="0" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="particle" uid="" specifier="0">
+    <pos x="650.27246" y="200" z="433.21524"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="0" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="particle" uid="" specifier="0">
+    <pos x="600.16156" y="200" z="346.68597"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="0" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="particle" uid="" specifier="0">
+    <pos x="500.2923" y="200" z="346.52368"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="0" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="particle" uid="" specifier="0">
+    <pos x="449.8588" y="200" z="433.58408"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="0" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="particle" uid="" specifier="0">
+    <pos x="750.1484" y="200" z="433.37003"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="0" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="particle" uid="" specifier="0">
+    <pos x="800.27637" y="200" z="346.64117"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="0" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="particle" uid="" specifier="0">
+    <pos x="900.0633" y="200" z="346.49225"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="0" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="particle" uid="" specifier="0">
+    <pos x="950.1671" y="200" z="433.33633"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="0" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="rect" uid="1345" specifier="0">
+    <pos x="-4.3128357" y="0" z="70.21106"/>
+    <start x="0" y="0" z="1"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="628.9502" w="949.3915" h="0"/>
+  </element>
+  <element variety="rect" uid="64527" specifier="0">
+    <pos x="499.99994" y="-0.41738892" z="71.1142"/>
+    <start x="0" y="1" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="1" y="0" z="0"/>
+    <size l="99.50859" w="626.58417" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="100.550415" y="0" z="698.8286"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="50" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="100.47424" y="0" z="602.52026"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="50" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="99.84546" y="0" z="499.4768"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="50" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="101.516846" y="0" z="401.6046"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="50" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="98.858765" y="0.000061035156" z="297.99268"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="50" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="100.683105" y="0" z="201.14014"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="50" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="97.79651" y="0" z="98.50891"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="50" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="198.61823" y="0" z="96.77344"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="50" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="299.13263" y="0.000061035156" z="98.83716"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="50" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="401.097" y="0" z="98.149414"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="50" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="398.0611" y="0" z="199.25574"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="50" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="298.69006" y="0" z="198.69519"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="50" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="199.69604" y="0" z="198.51648"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="50" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="201.09192" y="0" z="300.37305"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="50" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="301.38373" y="0" z="301.60876"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="50" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="398.3952" y="0" z="299.44897"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="50" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="398.41595" y="0" z="399.5171"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="50" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="300.42627" y="0" z="400.82532"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="50" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="198.17035" y="0" z="399.6836"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="50" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="200.24695" y="0" z="498.5542"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="50" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="300.617" y="0" z="500.61157"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="50" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="399.24164" y="-0.000061035156" z="497.68945"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="50" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="398.25934" y="0" z="598.4879"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="50" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="301.36182" y="0" z="601.09375"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="50" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="199.33228" y="0" z="600.34534"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="50" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="197.46265" y="0" z="697.81116"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="50" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="299.03717" y="0.000061035156" z="697.5028"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="50" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="399.45844" y="0" z="698.34375"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="50" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="600.9055" y="0" z="698.9254"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="50" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="699.2206" y="0" z="699.9728"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="50" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="799.7634" y="0" z="698.8522"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="50" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="900.23724" y="0" z="699.8822"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="50" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="899.2736" y="0" z="600.2827"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="50" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="799.5438" y="0" z="600.1997"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="50" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="701.15466" y="0" z="600.228"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="50" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="601.4206" y="0" z="601.0215"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="50" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="600.6821" y="0" z="501.82483"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="50" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="600.6425" y="0" z="400.49463"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="50" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="701.0596" y="0" z="400.182"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="50" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="700.864" y="0" z="498.9403"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="50" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="799.82544" y="0" z="499.49646"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="50" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="900.0155" y="0.000061035156" z="500.55322"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="50" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="900.0853" y="0" z="398.22852"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="50" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="799.6803" y="0" z="399.4436"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="50" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="600.4228" y="0" z="299.5067"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="50" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="599.4115" y="0" z="200.96948"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="50" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="600.1966" y="0" z="98.28296"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="50" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="699.53265" y="0" z="99.85339"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="50" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="700.2442" y="0" z="299.69934"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="50" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="699.74585" y="0" z="200.16992"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="50" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="799.61664" y="0" z="100.87463"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="50" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="799.5545" y="0" z="200.3971"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="50" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="900.04395" y="0" z="102.4574"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="50" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="899.3611" y="0" z="198.56201"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="50" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="899.78656" y="0" z="299.32666"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="50" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="800.3511" y="0" z="300.0935"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="50" w="0" h="0"/>
+  </element>
+  <body variety="cuboid" uid="" specifier="0">
+    <genesis>1345</genesis>
+    <pos x="0" y="0" z="0"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="0" z="0"/>
+    <size l="0" w="0" h="100"/>
+  </body>
+</model>

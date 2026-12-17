@@ -1,0 +1,4712 @@
+<?xml version="1.0"?>
+<model>
+  <metadata>
+    <format id="superlattix" version_major="2" version_minor="1" version_patch="9"/>
+    <schema href="https://superlattix.com/schema/v2.1.xsd"/>
+    <created at="2026-12-11T17:26:00Z" tool="python-script" tool_version="---"/>
+  </metadata>
+  <element variety="normal_arrow" uid="" specifier="1">
+    <pos x="200" y="630" z="100"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="190" y="600" z="100"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="210" y="600" z="100"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="1">
+    <pos x="300" y="630" z="100"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="290" y="600" z="100"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="310" y="600" z="100"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="1">
+    <pos x="400" y="630" z="100"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="390" y="600" z="100"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="410" y="600" z="100"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="1">
+    <pos x="500" y="630" z="100"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="490" y="600" z="100"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="510" y="600" z="100"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="1">
+    <pos x="600" y="630" z="100"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="590" y="600" z="100"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="610" y="600" z="100"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="1">
+    <pos x="700" y="630" z="100"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="690" y="600" z="100"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="710" y="600" z="100"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="1">
+    <pos x="800" y="630" z="100"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="790" y="600" z="100"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="810" y="600" z="100"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="1">
+    <pos x="200" y="630" z="200"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="190" y="600" z="200"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="210" y="600" z="200"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="1">
+    <pos x="300" y="630" z="200"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="290" y="600" z="200"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="310" y="600" z="200"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="1">
+    <pos x="400" y="630" z="200"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="390" y="600" z="200"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="410" y="600" z="200"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="1">
+    <pos x="500" y="630" z="200"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="490" y="600" z="200"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="510" y="600" z="200"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="1">
+    <pos x="600" y="630" z="200"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="590" y="600" z="200"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="610" y="600" z="200"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="1">
+    <pos x="700" y="630" z="200"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="690" y="600" z="200"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="710" y="600" z="200"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="1">
+    <pos x="800" y="630" z="200"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="790" y="600" z="200"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="810" y="600" z="200"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="1">
+    <pos x="200" y="630" z="300"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="190" y="600" z="300"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="210" y="600" z="300"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="1">
+    <pos x="300" y="630" z="300"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="290" y="600" z="300"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="310" y="600" z="300"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="1">
+    <pos x="400" y="630" z="300"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="390" y="600" z="300"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="410" y="600" z="300"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="1">
+    <pos x="500" y="630" z="300"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="490" y="600" z="300"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="510" y="600" z="300"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="1">
+    <pos x="600" y="630" z="300"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="590" y="600" z="300"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="610" y="600" z="300"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="1">
+    <pos x="700" y="630" z="300"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="690" y="600" z="300"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="710" y="600" z="300"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="1">
+    <pos x="800" y="630" z="300"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="790" y="600" z="300"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="810" y="600" z="300"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="1">
+    <pos x="200" y="630" z="400"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="190" y="600" z="400"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="210" y="600" z="400"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="1">
+    <pos x="300" y="630" z="400"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="290" y="600" z="400"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="310" y="600" z="400"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="1">
+    <pos x="400" y="630" z="400"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="390" y="600" z="400"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="410" y="600" z="400"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="1">
+    <pos x="500" y="630" z="400"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="490" y="600" z="400"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="510" y="600" z="400"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="1">
+    <pos x="600" y="630" z="400"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="590" y="600" z="400"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="610" y="600" z="400"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="1">
+    <pos x="700" y="630" z="400"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="690" y="600" z="400"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="710" y="600" z="400"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="1">
+    <pos x="800" y="630" z="400"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="790" y="600" z="400"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="810" y="600" z="400"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="1">
+    <pos x="200" y="630" z="500"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="190" y="600" z="500"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="210" y="600" z="500"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="1">
+    <pos x="300" y="630" z="500"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="290" y="600" z="500"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="310" y="600" z="500"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="1">
+    <pos x="400" y="630" z="500"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="390" y="600" z="500"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="410" y="600" z="500"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="1">
+    <pos x="500" y="630" z="500"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="490" y="600" z="500"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="510" y="600" z="500"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="1">
+    <pos x="600" y="630" z="500"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="590" y="600" z="500"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="610" y="600" z="500"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="1">
+    <pos x="700" y="630" z="500"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="690" y="600" z="500"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="710" y="600" z="500"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="1">
+    <pos x="800" y="630" z="500"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="790" y="600" z="500"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="810" y="600" z="500"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="1">
+    <pos x="200" y="630" z="600"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="190" y="600" z="600"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="210" y="600" z="600"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="1">
+    <pos x="300" y="630" z="600"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="290" y="600" z="600"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="310" y="600" z="600"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="1">
+    <pos x="400" y="630" z="600"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="390" y="600" z="600"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="410" y="600" z="600"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="1">
+    <pos x="500" y="630" z="600"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="490" y="600" z="600"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="510" y="600" z="600"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="1">
+    <pos x="600" y="630" z="600"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="590" y="600" z="600"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="610" y="600" z="600"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="1">
+    <pos x="700" y="630" z="600"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="690" y="600" z="600"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="710" y="600" z="600"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="1">
+    <pos x="800" y="630" z="600"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="790" y="600" z="600"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="810" y="600" z="600"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="1">
+    <pos x="200" y="630" z="700"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="190" y="600" z="700"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="210" y="600" z="700"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="1">
+    <pos x="300" y="630" z="700"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="290" y="600" z="700"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="310" y="600" z="700"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="1">
+    <pos x="400" y="630" z="700"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="390" y="600" z="700"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="410" y="600" z="700"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="1">
+    <pos x="500" y="630" z="700"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="490" y="600" z="700"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="510" y="600" z="700"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="1">
+    <pos x="600" y="630" z="700"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="590" y="600" z="700"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="610" y="600" z="700"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="1">
+    <pos x="700" y="630" z="700"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="690" y="600" z="700"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="710" y="600" z="700"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="1">
+    <pos x="800" y="630" z="700"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="790" y="600" z="700"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="810" y="600" z="700"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="1">
+    <pos x="200" y="630" z="800"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="190" y="600" z="800"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="210" y="600" z="800"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="1">
+    <pos x="300" y="630" z="800"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="290" y="600" z="800"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="310" y="600" z="800"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="1">
+    <pos x="400" y="630" z="800"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="390" y="600" z="800"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="410" y="600" z="800"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="1">
+    <pos x="500" y="630" z="800"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="490" y="600" z="800"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="510" y="600" z="800"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="1">
+    <pos x="600" y="630" z="800"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="590" y="600" z="800"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="610" y="600" z="800"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="1">
+    <pos x="700" y="630" z="800"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="690" y="600" z="800"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="710" y="600" z="800"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="1">
+    <pos x="800" y="630" z="800"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="790" y="600" z="800"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="810" y="600" z="800"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="200" y="370" z="100"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="200" y="400" z="90"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="200" y="400" z="110"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="300" y="370" z="100"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="300" y="400" z="90"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="300" y="400" z="110"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="400" y="370" z="100"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="400" y="400" z="90"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="400" y="400" z="110"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="500" y="370" z="100"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="500" y="400" z="90"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="500" y="400" z="110"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="600" y="370" z="100"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="600" y="400" z="90"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="600" y="400" z="110"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="700" y="370" z="100"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="700" y="400" z="90"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="700" y="400" z="110"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="800" y="370" z="100"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="800" y="400" z="90"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="800" y="400" z="110"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="200" y="370" z="200"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="200" y="400" z="190"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="200" y="400" z="210"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="300" y="370" z="200"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="300" y="400" z="190"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="300" y="400" z="210"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="400" y="370" z="200"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="400" y="400" z="190"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="400" y="400" z="210"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="500" y="370" z="200"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="500" y="400" z="190"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="500" y="400" z="210"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="600" y="370" z="200"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="600" y="400" z="190"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="600" y="400" z="210"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="700" y="370" z="200"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="700" y="400" z="190"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="700" y="400" z="210"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="800" y="370" z="200"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="800" y="400" z="190"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="800" y="400" z="210"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="200" y="370" z="300"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="200" y="400" z="290"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="200" y="400" z="310"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="300" y="370" z="300"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="300" y="400" z="290"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="300" y="400" z="310"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="400" y="370" z="300"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="400" y="400" z="290"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="400" y="400" z="310"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="500" y="370" z="300"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="500" y="400" z="290"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="500" y="400" z="310"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="600" y="370" z="300"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="600" y="400" z="290"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="600" y="400" z="310"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="700" y="370" z="300"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="700" y="400" z="290"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="700" y="400" z="310"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="800" y="370" z="300"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="800" y="400" z="290"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="800" y="400" z="310"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="200" y="370" z="400"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="200" y="400" z="390"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="200" y="400" z="410"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="300" y="370" z="400"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="300" y="400" z="390"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="300" y="400" z="410"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="400" y="370" z="400"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="400" y="400" z="390"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="400" y="400" z="410"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="500" y="370" z="400"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="500" y="400" z="390"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="500" y="400" z="410"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="600" y="370" z="400"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="600" y="400" z="390"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="600" y="400" z="410"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="700" y="370" z="400"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="700" y="400" z="390"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="700" y="400" z="410"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="800" y="370" z="400"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="800" y="400" z="390"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="800" y="400" z="410"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="200" y="370" z="500"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="200" y="400" z="490"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="200" y="400" z="510"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="300" y="370" z="500"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="300" y="400" z="490"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="300" y="400" z="510"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="400" y="370" z="500"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="400" y="400" z="490"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="400" y="400" z="510"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="500" y="370" z="500"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="500" y="400" z="490"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="500" y="400" z="510"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="600" y="370" z="500"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="600" y="400" z="490"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="600" y="400" z="510"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="700" y="370" z="500"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="700" y="400" z="490"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="700" y="400" z="510"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="800" y="370" z="500"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="800" y="400" z="490"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="800" y="400" z="510"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="200" y="370" z="600"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="200" y="400" z="590"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="200" y="400" z="610"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="300" y="370" z="600"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="300" y="400" z="590"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="300" y="400" z="610"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="400" y="370" z="600"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="400" y="400" z="590"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="400" y="400" z="610"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="500" y="370" z="600"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="500" y="400" z="590"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="500" y="400" z="610"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="600" y="370" z="600"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="600" y="400" z="590"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="600" y="400" z="610"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="700" y="370" z="600"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="700" y="400" z="590"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="700" y="400" z="610"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="800" y="370" z="600"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="800" y="400" z="590"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="800" y="400" z="610"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="200" y="370" z="700"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="200" y="400" z="690"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="200" y="400" z="710"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="300" y="370" z="700"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="300" y="400" z="690"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="300" y="400" z="710"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="400" y="370" z="700"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="400" y="400" z="690"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="400" y="400" z="710"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="500" y="370" z="700"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="500" y="400" z="690"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="500" y="400" z="710"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="600" y="370" z="700"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="600" y="400" z="690"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="600" y="400" z="710"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="700" y="370" z="700"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="700" y="400" z="690"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="700" y="400" z="710"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="800" y="370" z="700"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="800" y="400" z="690"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="800" y="400" z="710"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="200" y="370" z="800"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="200" y="400" z="790"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="200" y="400" z="810"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="300" y="370" z="800"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="300" y="400" z="790"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="300" y="400" z="810"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="400" y="370" z="800"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="400" y="400" z="790"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="400" y="400" z="810"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="500" y="370" z="800"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="500" y="400" z="790"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="500" y="400" z="810"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="600" y="370" z="800"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="600" y="400" z="790"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="600" y="400" z="810"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="700" y="370" z="800"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="700" y="400" z="790"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="700" y="400" z="810"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="800" y="370" z="800"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="800" y="400" z="790"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="800" y="400" z="810"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="1">
+    <pos x="200" y="230" z="100"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="190" y="200" z="100"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="210" y="200" z="100"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="1">
+    <pos x="300" y="230" z="100"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="290" y="200" z="100"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="310" y="200" z="100"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="1">
+    <pos x="400" y="230" z="100"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="390" y="200" z="100"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="410" y="200" z="100"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="1">
+    <pos x="500" y="230" z="100"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="490" y="200" z="100"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="510" y="200" z="100"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="1">
+    <pos x="600" y="230" z="100"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="590" y="200" z="100"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="610" y="200" z="100"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="1">
+    <pos x="700" y="230" z="100"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="690" y="200" z="100"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="710" y="200" z="100"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="1">
+    <pos x="800" y="230" z="100"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="790" y="200" z="100"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="810" y="200" z="100"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="1">
+    <pos x="200" y="230" z="200"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="190" y="200" z="200"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="210" y="200" z="200"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="1">
+    <pos x="300" y="230" z="200"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="290" y="200" z="200"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="310" y="200" z="200"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="1">
+    <pos x="400" y="230" z="200"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="390" y="200" z="200"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="410" y="200" z="200"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="1">
+    <pos x="500" y="230" z="200"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="490" y="200" z="200"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="510" y="200" z="200"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="1">
+    <pos x="600" y="230" z="200"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="590" y="200" z="200"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="610" y="200" z="200"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="1">
+    <pos x="700" y="230" z="200"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="690" y="200" z="200"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="710" y="200" z="200"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="1">
+    <pos x="800" y="230" z="200"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="790" y="200" z="200"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="810" y="200" z="200"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="1">
+    <pos x="200" y="230" z="300"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="190" y="200" z="300"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="210" y="200" z="300"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="1">
+    <pos x="300" y="230" z="300"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="290" y="200" z="300"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="310" y="200" z="300"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="1">
+    <pos x="400" y="230" z="300"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="390" y="200" z="300"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="410" y="200" z="300"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="1">
+    <pos x="500" y="230" z="300"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="490" y="200" z="300"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="510" y="200" z="300"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="1">
+    <pos x="600" y="230" z="300"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="590" y="200" z="300"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="610" y="200" z="300"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="1">
+    <pos x="700" y="230" z="300"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="690" y="200" z="300"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="710" y="200" z="300"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="1">
+    <pos x="800" y="230" z="300"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="790" y="200" z="300"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="810" y="200" z="300"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="1">
+    <pos x="200" y="230" z="400"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="190" y="200" z="400"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="210" y="200" z="400"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="1">
+    <pos x="300" y="230" z="400"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="290" y="200" z="400"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="310" y="200" z="400"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="1">
+    <pos x="400" y="230" z="400"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="390" y="200" z="400"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="410" y="200" z="400"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="1">
+    <pos x="500" y="230" z="400"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="490" y="200" z="400"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="510" y="200" z="400"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="1">
+    <pos x="600" y="230" z="400"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="590" y="200" z="400"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="610" y="200" z="400"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="1">
+    <pos x="700" y="230" z="400"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="690" y="200" z="400"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="710" y="200" z="400"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="1">
+    <pos x="800" y="230" z="400"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="790" y="200" z="400"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="810" y="200" z="400"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="1">
+    <pos x="200" y="230" z="500"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="190" y="200" z="500"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="210" y="200" z="500"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="1">
+    <pos x="300" y="230" z="500"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="290" y="200" z="500"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="310" y="200" z="500"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="1">
+    <pos x="400" y="230" z="500"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="390" y="200" z="500"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="410" y="200" z="500"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="1">
+    <pos x="500" y="230" z="500"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="490" y="200" z="500"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="510" y="200" z="500"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="1">
+    <pos x="600" y="230" z="500"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="590" y="200" z="500"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="610" y="200" z="500"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="1">
+    <pos x="700" y="230" z="500"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="690" y="200" z="500"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="710" y="200" z="500"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="1">
+    <pos x="800" y="230" z="500"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="790" y="200" z="500"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="810" y="200" z="500"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="1">
+    <pos x="200" y="230" z="600"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="190" y="200" z="600"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="210" y="200" z="600"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="1">
+    <pos x="300" y="230" z="600"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="290" y="200" z="600"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="310" y="200" z="600"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="1">
+    <pos x="400" y="230" z="600"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="390" y="200" z="600"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="410" y="200" z="600"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="1">
+    <pos x="500" y="230" z="600"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="490" y="200" z="600"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="510" y="200" z="600"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="1">
+    <pos x="600" y="230" z="600"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="590" y="200" z="600"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="610" y="200" z="600"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="1">
+    <pos x="700" y="230" z="600"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="690" y="200" z="600"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="710" y="200" z="600"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="1">
+    <pos x="800" y="230" z="600"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="790" y="200" z="600"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="810" y="200" z="600"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="1">
+    <pos x="200" y="230" z="700"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="190" y="200" z="700"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="210" y="200" z="700"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="1">
+    <pos x="300" y="230" z="700"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="290" y="200" z="700"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="310" y="200" z="700"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="1">
+    <pos x="400" y="230" z="700"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="390" y="200" z="700"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="410" y="200" z="700"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="1">
+    <pos x="500" y="230" z="700"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="490" y="200" z="700"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="510" y="200" z="700"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="1">
+    <pos x="600" y="230" z="700"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="590" y="200" z="700"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="610" y="200" z="700"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="1">
+    <pos x="700" y="230" z="700"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="690" y="200" z="700"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="710" y="200" z="700"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="1">
+    <pos x="800" y="230" z="700"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="790" y="200" z="700"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="810" y="200" z="700"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="1">
+    <pos x="200" y="230" z="800"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="190" y="200" z="800"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="210" y="200" z="800"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="1">
+    <pos x="300" y="230" z="800"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="290" y="200" z="800"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="310" y="200" z="800"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="1">
+    <pos x="400" y="230" z="800"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="390" y="200" z="800"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="410" y="200" z="800"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="1">
+    <pos x="500" y="230" z="800"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="490" y="200" z="800"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="510" y="200" z="800"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="1">
+    <pos x="600" y="230" z="800"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="590" y="200" z="800"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="610" y="200" z="800"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="1">
+    <pos x="700" y="230" z="800"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="690" y="200" z="800"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="710" y="200" z="800"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="1">
+    <pos x="800" y="230" z="800"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="-1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="790" y="200" z="800"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="810" y="200" z="800"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="200" y="-30" z="100"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="200" y="0" z="90"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="200" y="0" z="110"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="300" y="-30" z="100"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="300" y="0" z="90"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="300" y="0" z="110"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="400" y="-30" z="100"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="400" y="0" z="90"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="400" y="0" z="110"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="500" y="-30" z="100"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="500" y="0" z="90"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="500" y="0" z="110"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="600" y="-30" z="100"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="600" y="0" z="90"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="600" y="0" z="110"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="700" y="-30" z="100"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="700" y="0" z="90"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="700" y="0" z="110"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="800" y="-30" z="100"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="800" y="0" z="90"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="800" y="0" z="110"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="200" y="-30" z="200"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="200" y="0" z="190"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="200" y="0" z="210"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="300" y="-30" z="200"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="300" y="0" z="190"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="300" y="0" z="210"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="400" y="-30" z="200"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="400" y="0" z="190"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="400" y="0" z="210"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="500" y="-30" z="200"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="500" y="0" z="190"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="500" y="0" z="210"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="600" y="-30" z="200"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="600" y="0" z="190"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="600" y="0" z="210"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="700" y="-30" z="200"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="700" y="0" z="190"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="700" y="0" z="210"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="800" y="-30" z="200"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="800" y="0" z="190"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="800" y="0" z="210"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="200" y="-30" z="300"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="200" y="0" z="290"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="200" y="0" z="310"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="300" y="-30" z="300"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="300" y="0" z="290"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="300" y="0" z="310"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="400" y="-30" z="300"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="400" y="0" z="290"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="400" y="0" z="310"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="500" y="-30" z="300"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="500" y="0" z="290"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="500" y="0" z="310"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="600" y="-30" z="300"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="600" y="0" z="290"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="600" y="0" z="310"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="700" y="-30" z="300"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="700" y="0" z="290"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="700" y="0" z="310"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="800" y="-30" z="300"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="800" y="0" z="290"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="800" y="0" z="310"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="200" y="-30" z="400"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="200" y="0" z="390"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="200" y="0" z="410"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="300" y="-30" z="400"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="300" y="0" z="390"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="300" y="0" z="410"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="400" y="-30" z="400"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="400" y="0" z="390"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="400" y="0" z="410"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="500" y="-30" z="400"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="500" y="0" z="390"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="500" y="0" z="410"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="600" y="-30" z="400"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="600" y="0" z="390"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="600" y="0" z="410"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="700" y="-30" z="400"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="700" y="0" z="390"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="700" y="0" z="410"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="800" y="-30" z="400"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="800" y="0" z="390"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="800" y="0" z="410"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="200" y="-30" z="500"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="200" y="0" z="490"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="200" y="0" z="510"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="300" y="-30" z="500"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="300" y="0" z="490"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="300" y="0" z="510"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="400" y="-30" z="500"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="400" y="0" z="490"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="400" y="0" z="510"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="500" y="-30" z="500"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="500" y="0" z="490"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="500" y="0" z="510"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="600" y="-30" z="500"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="600" y="0" z="490"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="600" y="0" z="510"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="700" y="-30" z="500"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="700" y="0" z="490"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="700" y="0" z="510"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="800" y="-30" z="500"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="800" y="0" z="490"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="800" y="0" z="510"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="200" y="-30" z="600"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="200" y="0" z="590"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="200" y="0" z="610"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="300" y="-30" z="600"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="300" y="0" z="590"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="300" y="0" z="610"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="400" y="-30" z="600"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="400" y="0" z="590"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="400" y="0" z="610"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="500" y="-30" z="600"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="500" y="0" z="590"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="500" y="0" z="610"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="600" y="-30" z="600"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="600" y="0" z="590"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="600" y="0" z="610"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="700" y="-30" z="600"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="700" y="0" z="590"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="700" y="0" z="610"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="800" y="-30" z="600"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="800" y="0" z="590"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="800" y="0" z="610"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="200" y="-30" z="700"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="200" y="0" z="690"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="200" y="0" z="710"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="300" y="-30" z="700"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="300" y="0" z="690"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="300" y="0" z="710"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="400" y="-30" z="700"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="400" y="0" z="690"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="400" y="0" z="710"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="500" y="-30" z="700"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="500" y="0" z="690"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="500" y="0" z="710"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="600" y="-30" z="700"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="600" y="0" z="690"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="600" y="0" z="710"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="700" y="-30" z="700"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="700" y="0" z="690"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="700" y="0" z="710"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="800" y="-30" z="700"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="800" y="0" z="690"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="800" y="0" z="710"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="200" y="-30" z="800"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="200" y="0" z="790"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="200" y="0" z="810"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="300" y="-30" z="800"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="300" y="0" z="790"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="300" y="0" z="810"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="400" y="-30" z="800"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="400" y="0" z="790"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="400" y="0" z="810"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="500" y="-30" z="800"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="500" y="0" z="790"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="500" y="0" z="810"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="600" y="-30" z="800"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="600" y="0" z="790"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="600" y="0" z="810"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="700" y="-30" z="800"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="700" y="0" z="790"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="700" y="0" z="810"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="normal_arrow" uid="" specifier="0">
+    <pos x="800" y="-30" z="800"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="68" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="800" y="0" z="790"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+  <element variety="sphere" uid="" specifier="0">
+    <pos x="800" y="0" z="810"/>
+    <start x="0" y="0" z="0"/>
+    <end x="0" y="0" z="0"/>
+    <dir x="0" y="1" z="0"/>
+    <size l="10" w="0" h="0"/>
+  </element>
+</model>

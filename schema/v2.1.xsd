@@ -1,0 +1,111 @@
+<xs:schema attributeFormDefault="unqualified" elementFormDefault="qualified"
+           xmlns:xs="http://www.w3.org/2001/XMLSchema">
+
+  <xs:element name="model" type="modelType"/>
+
+  <xs:simpleType name="versionComponentType">
+    <xs:restriction base="xs:token">
+      <xs:pattern value="[A-Za-z0-9][A-Za-z0-9_\-]*"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <xs:simpleType name="uidType">
+    <xs:restriction base="xs:string">
+      <xs:pattern value="[0-9]*"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <xs:complexType name="formatType">
+    <xs:simpleContent>
+      <xs:extension base="xs:string">
+        <xs:attribute type="xs:string" name="id" use="required"/>
+        <xs:attribute type="versionComponentType" name="version_major" use="required"/>
+        <xs:attribute type="versionComponentType" name="version_minor" use="required"/>
+        <xs:attribute type="versionComponentType" name="version_patch" use="required"/>
+      </xs:extension>
+    </xs:simpleContent>
+  </xs:complexType>
+
+  <xs:complexType name="schemaType">
+    <xs:simpleContent>
+      <xs:extension base="xs:string">
+        <xs:attribute type="xs:string" name="href"/>
+      </xs:extension>
+    </xs:simpleContent>
+  </xs:complexType>
+
+  <xs:complexType name="createdType">
+    <xs:simpleContent>
+      <xs:extension base="xs:string">
+        <xs:attribute type="xs:dateTime" name="at"/>
+        <xs:attribute type="xs:string" name="tool"/>
+        <xs:attribute type="xs:string" name="tool_version"/>
+      </xs:extension>
+    </xs:simpleContent>
+  </xs:complexType>
+
+  <xs:complexType name="metadataType">
+    <xs:sequence>
+      <xs:element type="formatType" name="format"/>
+      <xs:element type="schemaType" name="schema"/>
+      <!-- <xs:element type="xs:string" name="title"/> -->
+      <xs:element type="createdType" name="created"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="vecType">
+    <xs:simpleContent>
+      <xs:extension base="xs:string">
+        <xs:attribute type="xs:float" name="x" use="optional"/>
+        <xs:attribute type="xs:float" name="y" use="optional"/>
+        <xs:attribute type="xs:float" name="z" use="optional"/>
+      </xs:extension>
+    </xs:simpleContent>
+  </xs:complexType>
+
+  <xs:complexType name="sizeType">
+    <xs:simpleContent>
+      <xs:extension base="xs:string">
+        <xs:attribute type="xs:float" name="l" use="optional"/>
+        <xs:attribute type="xs:float" name="w" use="optional"/>
+        <xs:attribute type="xs:float" name="h" use="optional"/>
+      </xs:extension>
+    </xs:simpleContent>
+  </xs:complexType>
+
+  <xs:complexType name="elementType">
+    <xs:sequence>
+      <xs:element type="vecType" name="pos" minOccurs="0"/>
+      <xs:element type="vecType" name="start" minOccurs="0"/>
+      <xs:element type="vecType" name="end" minOccurs="0"/>
+      <xs:element type="vecType" name="dir" minOccurs="0"/>
+      <xs:element type="sizeType" name="size" minOccurs="0"/>
+    </xs:sequence>
+    <xs:attribute type="xs:string" name="variety" use="optional"/>
+    <xs:attribute type="uidType" name="uid" use="optional"/>
+    <xs:attribute type="xs:unsignedByte" name="specifier" use="optional"/>
+  </xs:complexType>
+
+  <xs:complexType name="bodyType">
+    <xs:sequence>
+      <xs:element type="xs:unsignedLong" name="genesis" minOccurs="0" maxOccurs="unbounded"/>
+      <xs:element type="vecType" name="pos"/>
+      <xs:element type="vecType" name="start"/>
+      <xs:element type="vecType" name="end"/>
+      <xs:element type="vecType" name="dir"/>
+      <xs:element type="sizeType" name="size"/>
+    </xs:sequence>
+    <xs:attribute type="xs:string" name="variety"/>
+    <xs:attribute type="uidType" name="uid"/>
+    <xs:attribute type="xs:unsignedByte" name="specifier"/>
+  </xs:complexType>
+
+  <xs:complexType name="modelType">
+    <xs:sequence>
+      <xs:element type="metadataType" name="metadata"/>
+      <xs:element type="elementType" name="element" minOccurs="0" maxOccurs="unbounded"/>
+      <xs:element type="bodyType" name="body" minOccurs="0" maxOccurs="unbounded"/>
+    </xs:sequence>
+  </xs:complexType>
+
+</xs:schema>

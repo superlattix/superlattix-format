@@ -1,0 +1,46 @@
+# Folders #
+###########
+bin/
+pkg/
+_*
+
+# Settings #
+# Config, params and settings files are excluded, as they refer to specific 
+# paths to files, which may differ from one computer to another
+###################
+
+# Compiled source #
+###################
+
+
+# Packages #
+############
+*.sublime-project
+*.sublime-workspace
+*.code-workspace
+# it's better to unpack these files and commit the raw source
+# git has its own built in compression methods:
+*.7z
+*.dmg
+*.gz
+*.iso
+*.jar
+*.rar
+*.tar
+*.zip
+
+# Excluded image
+
+
+# Logs and databases #
+######################
+
+
+# OS generated files #
+######################
+.DS_Store
+.DS_Store?
+._*
+.Trashes
+.stignore
+.stfolder/
